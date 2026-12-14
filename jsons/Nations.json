@@ -14,9 +14,8 @@
 		"outerColor": [0,0,0],
 		"innerColor": [142,22,0],
 		"uniqueName": "Word of Nod",
-		"uniques": ["[+30]% Strength <vs [City-States]>", "[+2] Movement <for [Armored] units>"],
-		"cities": ["Ketilsstaoir","Frooaross","Hraun","Geirhildarvatn","Dumbshaf","Leioolfsstaoir","Hraunsass","Mosfell","Geirmundarstaoir","Holmgaror","Selaeyrr",
-"Horga","Fellshverfi","Kalfborgara","Reykir inir efri","Bolstaor","Beruvikrhraun","Berghylr","Rauosgil"]
+		"uniques": ["[+30]% Strength <vs [City-States]>", "[+1] Movement <for [Infantry] units>"],
+		"cities": ["Ketilsstaoir","Frooaross","Hraun","Geirhildarvatn","Dumbshaf","Leioolfsstaoir","Hraunsass","Mosfell","Geirmundarstaoir","Holmgaror","Selaeyrr","Horga","Fellshverfi","Kalfborgara","Reykir inir efri","Bolstaor","Beruvikrhraun","Berghylr","Rauosgil"]
 	},
 
 	{
@@ -34,8 +33,21 @@
 		"outerColor": [139,0,0],
 		"innerColor": [0,0,0],
 		"uniqueName": "Purification",
-		"uniques": ["No damage penalty for wounded units <for [non-air] units>"],
-		"cities": ["Ketilsstaoir","Frooaross","Hraun","Geirhildarvatn","Dumbshaf","Leioolfsstaoir","Hraunsass","Mosfell","Geirmundarstaoir","Holmgaror","Selaeyrr",
-"Horga","Fellshverfi","Kalfborgara","Reykir inir efri","Bolstaor","Beruvikrhraun","Berghylr","Rauosgil"]
-	}
+		"uniques": ["No damage penalty for wounded units <for [non-air] units>", "Resting point for Influence with City-States is increased by [100]"],
+		"cities": ["Ketilsstaoir","Frooaross","Hraun","Geirhildarvatn","Dumbshaf","Leioolfsstaoir","Hraunsass","Mosfell","Geirmundarstaoir","Holmgaror","Selaeyrr","Horga","Fellshverfi","Kalfborgara","Reykir inir efri","Bolstaor","Beruvikrhraun","Berghylr","Rauosgil"]
+	},
+
+	{
+		"name": "New John City",
+		"adjective": ["Johnite"],
+		"cityStateType": "John",
+		"startBias": ["Grassland"],
+		"declaringWar": "The Johns hunger for freedom. To war!",
+		"attacked": "Aww [REDACTED], here we go again.",
+		"defeated": "#@!$!@$!!!!",
+		"uniques": ["[+1000]% growth [in all cities]"],
+		"outerColor": [25, 4, 4],
+		"innerColor": [159, 63, 63],
+		"cities": ["New John City"]
+	},
 ]

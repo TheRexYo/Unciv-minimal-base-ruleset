@@ -1,0 +1,13 @@
+[
+    {
+        "name": "John",
+        "friendBonusUniques": [
+			"Free [Rifleman] appears <upon declaring war on [Major] Civilizations>"
+		],
+        "allyBonusUniques": [
+			"Free [John] appears <upon declaring war on [Major] Civilizations>",
+			"Free [Rifleman] appears <upon turn start>"
+		],
+        "color": [24, 0, 0]
+    }
+]

@@ -14,5 +14,17 @@
 		"rangedStrength": 7,
 		"cost": 40,
 		"attackSound": "shot"
+	},
+    {
+		"name": "John",
+		"uniqueTo": "New John City",
+		"replaces": "Rifleman",
+		"unitType": "Infantry",
+		"movement": 2,
+		"strength": 18,
+        "range": 1,
+		"rangedStrength": 7,
+		"cost": 40,
+		"attackSound": "shot"
 	}
 ]
